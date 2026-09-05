@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.superpowers/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# 原始/大体积数据由脚本重新生成，不提交；data/sample/ 例外
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+# Excel 打开时产生的临时锁文件
+~$*.xlsx

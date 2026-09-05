@@ -1,0 +1,5 @@
+# 统一换行符：Windows 上重跑 run_all.py 写出的 CRLF 文件，git 也按 LF 比较，不会显示成"改动"
+* text=auto eol=lf
+*.png binary
+*.xlsx binary
+*.duckdb binary
