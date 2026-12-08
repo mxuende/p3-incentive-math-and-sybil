@@ -1,0 +1,7 @@
+scenario,policy,n_blocked,blocked_legit,n_review,n_sybil_in_review,review_sybil_share,review_capacity,within_capacity,block_recall,block_plus_review_recall,hard_negative_blocked,budget_saved_usd,wrongly_withheld_usd,budget_saved_after_review_usd
+baseline,rules_review,2294,14,1088,120,0.11029411764705882,2000,True,0.95,1.0,1,1698.75,10.35,1752.75
+baseline,combined_review,2375,95,1007,120,0.11916583912611718,2000,True,0.95,1.0,20,1698.75,88.65,1752.75
+red_team,rules_review,1968,14,1299,302,0.23248652809853734,2000,True,0.8141666666666667,0.94,1,1485.9,10.35,1624.05
+red_team,combined_review,2151,109,1116,214,0.1917562724014337,2000,True,0.8508333333333333,0.94,22,1525.95,96.3,1624.05
+red_team_delayed_cashout,rules_review,603,14,3387,1457,0.4301741954532034,2000,False,0.24541666666666667,0.8525,1,528.3000000000001,10.35,1529.55
+red_team_delayed_cashout,combined_review,970,380,3020,1456,0.4821192052980132,2000,False,0.24583333333333332,0.8525,26,529.2,290.7,1529.55

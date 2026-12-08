@@ -1,0 +1,21 @@
+metric,value,note
+ev_per_draw_usd,0.45,每次抽奖期望成本（lottery_stats）
+total_draws,49914,全部抽奖资格（次）
+total_expected_reward_usd,22461.3,全部抽奖的期望成本
+sybil_draws,3895,羊毛党拿到的抽奖资格（次）
+sybil_expected_reward_usd,1752.75,羊毛党拿到的期望奖励（不拦截时）
+sybil_account_share,0.06,羊毛党占账号数的比例
+sybil_reward_share,0.07803421885643307,羊毛党占奖励预算的比例
+reward_per_sybil_account_usd,0.7303125,每个羊毛账号的期望奖励
+reward_per_legit_participant_usd,0.6105114976415094,每个完成任务的真实用户的期望奖励
+legit_invites_per_participant,0.35669221698113207,真实用户：每个完成任务的人带来的有效邀请（实测 K）
+sybil_invites_per_participant,0.6229166666666667,羊毛党：每个完成任务的号带来的有效邀请
+model_invites_per_participant,0.3523316062176167,裂变模型：每个参与者的期望有效邀请（E[N] − 1）
+sybil_realized_reward_usd,1714.0,羊毛党实际抽中的奖品成本（含运气）
+policy_budget_saved_usd,1698.75,推荐方案：自动拦截后节省
+policy_budget_saved_pct,0.9691912708600771,推荐方案：自动拦截节省占羊毛党期望奖励的比例
+policy_budget_saved_after_review_usd,1752.75,推荐方案：加上复核后节省（假设复核结论正确）
+policy_wrongly_withheld_usd,10.35,推荐方案：自动拦截误扣真实用户的奖励
+invite_cap,10,假设：每人邀请奖励上限（次）
+invite_cap_sybil_saving_usd,486.0,邀请上限少发给羊毛党的奖励（不依赖识别）
+invite_cap_legit_cost_usd,54.9,邀请上限少发给真实用户（主要是 KOL）的奖励

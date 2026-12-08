@@ -1,0 +1,21 @@
+ring_id,modus_operandi,n_accounts,mo_cn
+R01,funding_hub,93,同源资金分发 + 归集
+R02,device_farm,160,设备农场（群控/模拟器）
+R03,proxy_star,200,代理网段 + 星形邀请
+R04,device_farm,177,设备农场（群控/模拟器）
+R05,stealth,67,全面伪装（交易所出入金 + 拟人节奏）
+R06,human_farm,99,真人众包（兼职刷单）
+R07,chain_invite,158,链式邀请
+R08,fragmented,97,拆分小组（多分发/归集地址）
+R09,fragmented,77,拆分小组（多分发/归集地址）
+R10,proxy_star,114,代理网段 + 星形邀请
+R11,chain_invite,156,链式邀请
+R12,human_farm,49,真人众包（兼职刷单）
+R13,stealth,53,全面伪装（交易所出入金 + 拟人节奏）
+R14,chain_invite,120,链式邀请
+R15,funding_hub,142,同源资金分发 + 归集
+R16,device_farm,90,设备农场（群控/模拟器）
+R17,proxy_star,128,代理网段 + 星形邀请
+R18,device_farm,162,设备农场（群控/模拟器）
+R19,funding_hub,91,同源资金分发 + 归集
+R20,funding_hub,167,同源资金分发 + 归集

@@ -1,0 +1,5 @@
+metric,value,note
+excel_crosscheck_n_checks,42,交叉校验页的检查项数
+excel_crosscheck_n_consistent,42,Excel 公式结果 = Python 结果的项数
+excel_crosscheck_n_linked,30,其中能对上 key_numbers 指标的项数
+excel_crosscheck_tolerance,1e-09,允许的相对误差

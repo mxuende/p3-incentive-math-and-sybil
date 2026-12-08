@@ -1,0 +1,7 @@
+metric,value,unit,note
+ev_cost,0.45,USD/抽,每抽期望成本（两种口径通用）
+rtp_points,0.9,比例,积分兑换口径：E[X] ÷ 0.5 USD
+platform_margin,0.09999999999999998,比例,平台毛利率 = 1 − RTP（积分兑换口径）
+rtp_free,,比例,免费赠送口径：用户未付出，RTP 无定义
+sd,3.2361242250568814,USD/抽,每抽奖品价值的标准差
+p_any_win,0.421,比例,感知中奖率

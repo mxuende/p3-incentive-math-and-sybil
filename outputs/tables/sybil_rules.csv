@@ -1,0 +1,10 @@
+name,family,points,expr,why,真实用户命中率,羊毛党命中率
+shared_device,关联,3,device_degree >= 3,一台设备 ≥ 3 个账号：家庭共用平板一般是 2 个，3 个以上多为群控/模拟器,0.0046010638297872344,0.24541666666666667
+ip24_reg_burst,关联,2,reg_burst_ip24 >= 5,同一 /24 网段 30 分钟内注册 ≥ 5 个：代理/机房 IP 批量注册,0.0021542553191489363,0.4220833333333333
+fund_fanout,关联,2,fund_src_degree >= 5 and fund_src_degree <= 300,资金来源给 5–300 个账号打过钱：分发 gas；更多的是交易所热钱包，排除,0.003297872340425532,0.6316666666666667
+payout_fanin,关联,3,payout_degree >= 5,提现地址收过 ≥ 5 个账号的钱：归集,0.0,0.6316666666666667
+low_quality_invites,关联,3,(n_invitees >= 10 and invitee_retention < 0.2) or (inviter_n_invitees >= 10 and inviter_invitee_retention < 0.2),邀请 ≥ 10 人但 24 小时后回来的不到 20%：刷邀请（真 KOL 的粉丝会留下来）,0.0,0.49125
+scripted_timing,行为,2,reg_to_deposit_s < 300 and task_to_draw_s < 30,注册 5 分钟内首充、且完成任务 30 秒内抽奖：脚本节奏,0.0007446808510638298,0.5125
+min_deposit,行为,1,deposit_usd >= 10.0 and deposit_usd < 10.5,首充卡在门槛 10.0–10.5 USD,0.05289893617021277,0.9291666666666667
+reward_only,行为,1,n_organic == 0,除了领奖没有任何自然行为,0.036436170212765955,0.935
+deposit_and_run,行为,2,cashout_ratio_7d >= 0.9,首充后 7 天内提走 ≥ 90%：充值只为领奖，领完就走（自己出本金的批量账号要在复核窗口内提现才算赚到；推迟提现会拖慢资金周转）,0.007952127659574468,0.9383333333333334

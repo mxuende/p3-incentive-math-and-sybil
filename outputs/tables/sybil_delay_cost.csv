@@ -1,0 +1,7 @@
+metric,value,note
+n_sybil_cashing_out,2252,红队场景里会提现的羊毛号
+capital_usd,28781.39,这些号的首充本金合计
+mean_days_to_cashout,3.525897592058088,照常提现：首充到第一次提现的平均天数
+mean_days_locked_if_delayed,22.698594048088943,延迟提现：首充到审核结束的平均天数（下限）
+turnover_slowdown,6.437678195537051,本金周转慢了几倍（同一笔本金能养的号少了几倍）
+sybil_expected_reward_usd,1752.75,红队场景羊毛党的期望奖励

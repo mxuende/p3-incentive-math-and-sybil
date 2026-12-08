@@ -1,0 +1,11 @@
+metric,value,unit,note
+n_users,40000,人,预计参与用户数
+mean_draws_per_user,1.3523316062176167,抽/人,E[N]
+cost_per_user,0.6085492227979276,USD/人,免费口径：每用户期望成本 E[N]×E[X]
+expected_total_cost,24341.9689119171,USD,E[S]
+total_cost_sd,754.5816730494112,USD,sd(S)
+budget_p95_clt,25583.145313663535,USD,CLT 近似的 95% 分位
+budget_p95_mc,25619.025,USD,"蒙特卡洛 20,000 次的 95% 分位"
+p_over_if_budget_equals_mean,0.4887,比例,按期望成本批预算时的超支概率（MC）
+p_over_if_budget_equals_clt_p95,0.0542,比例,按 CLT 95% 分位批预算时的实际超支概率（MC）
+buffer_over_mean_mc,0.05246313856960401,比例,95% 预算（MC）比期望成本多留的缓冲

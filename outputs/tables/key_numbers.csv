@@ -1,0 +1,148 @@
+metric,value,unit,source_file,note
+lottery_ev_cost_per_draw,0.45,USD/抽,outputs/tables/lottery_summary.csv,每抽期望成本（免费口径看这个）
+lottery_rtp_points,0.9,比例,outputs/tables/lottery_summary.csv,积分兑换口径 RTP = 每抽期望成本 / 0.5 USD
+lottery_platform_margin,0.1,比例,outputs/tables/lottery_summary.csv,平台毛利率 = 1 − RTP（积分兑换口径）
+lottery_sd_per_draw,3.236124,USD/抽,outputs/tables/lottery_summary.csv,每抽奖品价值的标准差
+lottery_p_any_win,0.421,比例,outputs/tables/lottery_summary.csv,感知中奖率（含手续费券）
+lottery_big_prize_cost_share,0.222222,比例,outputs/tables/lottery_prizes.csv,大奖占每抽期望成本的比例
+lottery_big_prize_square_share,0.936768,比例,outputs/tables/lottery_prizes.csv,大奖占 E[X²] 的比例（波动主要来源）
+pity_mc_max_abs_z,0.997924,标准误,outputs/tables/pity_mc_validation.csv,保底：精确解 vs 蒙特卡洛的最大 |z|（< 3 即在抽样误差之内）
+pity_n,500,抽,outputs/tables/pity_scan.csv,示例保底抽数：连续 N 抽未出大奖则第 N 抽必出
+pity_effective_big_rate,0.002541,比例,outputs/tables/pity_scan.csv,500 抽保底时的实际每抽大奖率（公示 0.1%）
+pity_expected_draws_to_big,393.621055,抽,outputs/tables/pity_scan.csv,500 抽保底时抽到大奖平均需要的抽数
+pity_cost_per_draw,0.603512,USD/抽,outputs/tables/pity_scan.csv,500 抽保底时的长期每抽成本
+pity_rtp_points,1.207023,比例,outputs/tables/pity_scan.csv,500 抽保底时的积分口径 RTP
+pity_share_big_from_pity,0.606986,比例,outputs/tables/pity_scan.csv,500 抽保底时靠保底送出的大奖占比
+pity_min_n_rtp_le_100,1096,抽,outputs/tables/pity_scan.csv,积分口径 RTP ≤ 100% 所需的最小保底抽数
+pity_soft_cost_per_draw,0.608508,USD/抽,outputs/tables/pity_scan.csv,软保底（第480抽起每抽+2%）+500抽硬保底：长期【每抽】成本（积分抽奖口径）；不是每位用户成本 campaign_cost_per_user（USD/人）
+pity_soft_rtp_points,1.217017,比例,outputs/tables/pity_scan.csv,软保底 + 500 抽硬保底时的积分口径 RTP
+pity_extra_cost_per_draw,0.153512,USD/抽,outputs/tables/pity_scan.csv,500 抽保底比无保底每抽多花的成本（0.6035 − 0.45）
+pity_points_loss_per_draw,0.103512,USD/抽,outputs/tables/pity_scan.csv,500 抽保底时积分口径每抽倒贴金额（成本 − 价格 0.5）
+pity_breakeven_cost_per_draw,0.499979,USD/抽,outputs/tables/pity_scan.csv,保底抽数取盈亏点 N 时的每抽成本（≤ 价格 0.5）
+referral_invites_per_seed,0.544,人,outputs/tables/referral_summary.csv,每个种子用户在前 3 层带来的期望成功邀请数
+referral_reward_cost_per_seed,0.2448,USD,outputs/tables/referral_summary.csv,每个种子用户的邀请奖励期望成本
+referral_infinite_levels_invites,0.55,人,outputs/tables/referral_summary.csv,不限层数时的期望邀请数（K<1 收敛）
+referral_total_cost_per_new_user,0.608549,USD/人,outputs/tables/referral_summary.csv,含裂变后摊到每个新用户的抽奖成本
+referral_attack_k15_invites_per_seed,7.125,人,outputs/tables/referral_summary.csv,K 被刷到 1.5 时每个种子的期望邀请数（3 层内）
+referral_level4_plus_population_share,0.003871,比例,outputs/tables/referral_summary.csv,模型忽略的第 4 层及以后被邀请人占参与者的比例
+referral_mean_draws_incl_level4_plus,1.350968,抽/人,outputs/tables/referral_summary.csv,计入第 4 层及以后被邀请人后的每人平均抽数
+referral_level4_plus_draws_rel_change,-0.001009,比例,outputs/tables/referral_summary.csv,计入后每人平均抽数的相对变化
+campaign_n_users,40000,人,outputs/tables/budget_quantiles.csv,预计参与用户数（模拟假设）
+campaign_mean_draws_per_user,1.352332,抽/人,outputs/tables/budget_quantiles.csv,每用户平均抽奖次数（1 次首充 + 邀请）
+campaign_cost_per_user,0.608549,USD/人,outputs/tables/budget_quantiles.csv,免费口径：每用户期望成本
+campaign_expected_cost,24341.968912,USD,outputs/tables/budget_quantiles.csv,活动期望总成本
+campaign_cost_sd,754.581673,USD,outputs/tables/budget_quantiles.csv,活动总成本标准差
+budget_p95_clt,25583.145314,USD,outputs/tables/budget_quantiles.csv,超支概率 ≤ 5% 的预算（CLT 近似）
+budget_p95_mc,25619.025,USD,outputs/tables/budget_quantiles.csv,超支概率 ≤ 5% 的预算（蒙特卡洛）
+budget_p_over_if_mean,0.4887,比例,outputs/tables/budget_quantiles.csv,只按期望成本批预算时的超支概率
+budget_p_over_if_clt,0.0542,比例,outputs/tables/budget_quantiles.csv,按 CLT 95% 分位批预算时的实际超支概率（MC，略高于 5%）
+budget_buffer_over_mean_mc,0.052463,比例,outputs/tables/budget_quantiles.csv,95% 预算（MC）比期望成本多留的缓冲比例
+budget_clt_rel_diff_n200,-0.011914,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,200 人时 CLT 95% 分位相对蒙特卡洛的偏差（负数 = 低估）
+budget_clt_p_over_n200,0.0572,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,200 人时按 CLT 分位批预算的实际超支概率（MC）
+budget_clt_rel_diff_n2000,-0.017658,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,2000 人时 CLT 95% 分位相对蒙特卡洛的偏差（负数 = 低估）
+budget_clt_p_over_n2000,0.06365,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,2000 人时按 CLT 分位批预算的实际超支概率（MC）
+budget_clt_rel_diff_n40000,-0.001401,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,40000 人时 CLT 95% 分位相对蒙特卡洛的偏差（负数 = 低估）
+budget_clt_p_over_n40000,0.0542,比例,outputs/tables/budget_clt_vs_mc_by_size.csv,40000 人时按 CLT 分位批预算的实际超支概率（MC）
+big_prize_expected_count,54.093,个,outputs/tables/big_prize_count.csv,活动期间大奖期望个数 λ = 总抽数 × 0.1%
+big_prize_p95_count,66,个,outputs/tables/big_prize_count.csv,大奖 95% 备货量（泊松近似，与二项精确值一致）
+design_current_win_rate,0.421,比例,outputs/tables/pool_design_summary.csv,现行方案：感知中奖率
+design_current_big_prize_prob,0.001,比例,outputs/tables/pool_design_summary.csv,现行方案：大奖概率
+design_current_p_over_budget_mc,0.01815,比例,outputs/tables/pool_design_summary.csv,"现行方案：预算 26,000 USD 下的超支概率（蒙特卡洛）"
+design_A_win_rate,0.7401,比例,outputs/tables/pool_design_summary.csv,A 中奖感优先：感知中奖率
+design_A_big_prize_prob,0.0001,比例,outputs/tables/pool_design_summary.csv,A 中奖感优先：大奖概率
+design_A_p_over_budget_mc,0.0,比例,outputs/tables/pool_design_summary.csv,"A 中奖感优先：预算 26,000 USD 下的超支概率（蒙特卡洛）"
+design_B_win_rate,0.4,比例,outputs/tables/pool_design_summary.csv,B 大奖吸睛：感知中奖率
+design_B_big_prize_prob,0.001809,比例,outputs/tables/pool_design_summary.csv,B 大奖吸睛：大奖概率
+design_B_p_over_budget_mc,0.04925,比例,outputs/tables/pool_design_summary.csv,"B 大奖吸睛：预算 26,000 USD 下的超支概率（蒙特卡洛）"
+design_C_win_rate,0.58,比例,outputs/tables/pool_design_summary.csv,C 均衡：感知中奖率
+design_C_big_prize_prob,0.000905,比例,outputs/tables/pool_design_summary.csv,C 均衡：大奖概率
+design_C_p_over_budget_mc,0.01235,比例,outputs/tables/pool_design_summary.csv,"C 均衡：预算 26,000 USD 下的超支概率（蒙特卡洛）"
+design_budget_usd,26000,USD,outputs/tables/pool_design_summary.csv,奖池设计使用的活动预算（假设）
+design_B_budget_slack_clt_usd,20.330889,USD,outputs/tables/pool_design_summary.csv,"B 方案在 26,000 预算下的 CLT 余量（B 被中奖率下限卡住，不是被预算卡住）"
+design_tight_budget_usd,25900,USD,outputs/tables/pool_design_tight_budget.csv,对照：收紧后的预算
+design_B_big_prize_prob_tight,0.001634,比例,outputs/tables/pool_design_tight_budget.csv,"预算收紧到 25,900 时（预算约束起作用）B 方案的大奖概率"
+sybil_expected_reward_usd,1752.75,USD,outputs/tables/sybil_budget.csv,不拦截时羊毛党拿走的期望奖励
+sybil_reward_share,0.078034,比例,outputs/tables/sybil_budget.csv,羊毛党占奖励预算的比例
+sybil_account_share,0.06,比例,outputs/tables/sybil_budget.csv,羊毛党占账号数的比例
+reward_per_sybil_account_usd,0.730313,USD/号,outputs/tables/sybil_budget.csv,每个羊毛账号的期望奖励（攻击者单号收益）
+reward_per_legit_participant_usd,0.610511,USD/人,outputs/tables/sybil_budget.csv,每个完成任务的真实用户的期望奖励
+legit_invites_per_participant,0.356692,人,outputs/tables/sybil_budget.csv,真实用户每人带来的有效邀请（实测 K）
+sybil_invites_per_participant,0.622917,人,outputs/tables/sybil_budget.csv,羊毛号每个带来的有效邀请
+policy_budget_saved_pct,0.969191,比例,outputs/tables/sybil_budget.csv,推荐方案：自动拦截节省占羊毛党期望奖励的比例
+policy_budget_saved_after_review_usd,1752.75,USD,outputs/tables/sybil_budget.csv,推荐方案：加上复核后节省（假设复核结论正确）
+invite_cap_sybil_saving_usd,486.0,USD,outputs/tables/sybil_budget.csv,邀请奖励每人上限 10 次：少发给羊毛党的奖励
+invite_cap_legit_cost_usd,54.9,USD,outputs/tables/sybil_budget.csv,邀请奖励每人上限 10 次：少发给真实用户的奖励
+delay_cashout_turnover_slowdown,6.437678,倍,outputs/tables/sybil_delay_cost.csv,延迟提现让羊毛党的本金周转慢了几倍
+delay_cashout_prioritized_coverage,0.850833,比例,outputs/tables/sybil_review_priority.csv,"延迟提现场景：复核队列按图谱优先排序、只看 2,000 个时，拦截 + 复核覆盖的羊毛号比例"
+redteam_combined_saving_per_extra_legit_usd,0.421579,USD/人,outputs/tables/sybil_policy_tradeoff.csv,红队场景：组合方案比规则多误杀 1 个真实用户，只多省这么多
+sybil_rules_precision,0.993897,比例,outputs/tables/sybil_eval.csv,①规则打分：precision（基线场景）
+sybil_rules_recall,0.95,比例,outputs/tables/sybil_eval.csv,①规则打分：recall（基线场景）
+sybil_rules_f1,0.971453,比例,outputs/tables/sybil_eval.csv,①规则打分：f1（基线场景）
+sybil_rules_hard_negative_fpr,0.0025,比例,outputs/tables/sybil_eval.csv,①规则打分：困难样本（共用 Wi-Fi 的真实用户）被误杀的比例
+sybil_rules_budget_saved_usd,1698.75,USD,outputs/tables/sybil_eval.csv,①规则打分：拦截后少发的羊毛党奖励（期望成本口径）
+sybil_graph_precision,0.8466,比例,outputs/tables/sybil_eval.csv,②关联图谱：precision（基线场景）
+sybil_graph_recall,0.850833,比例,outputs/tables/sybil_eval.csv,②关联图谱：recall（基线场景）
+sybil_graph_f1,0.848712,比例,outputs/tables/sybil_eval.csv,②关联图谱：f1（基线场景）
+sybil_graph_hard_negative_fpr,0.405,比例,outputs/tables/sybil_eval.csv,②关联图谱：困难样本（共用 Wi-Fi 的真实用户）被误杀的比例
+sybil_graph_budget_saved_usd,1525.95,USD,outputs/tables/sybil_eval.csv,②关联图谱：拦截后少发的羊毛党奖励（期望成本口径）
+sybil_isolation_forest_precision,0.9205,比例,outputs/tables/sybil_eval.csv,③孤立森林：precision（基线场景）
+sybil_isolation_forest_recall,0.767083,比例,outputs/tables/sybil_eval.csv,③孤立森林：recall（基线场景）
+sybil_isolation_forest_f1,0.836818,比例,outputs/tables/sybil_eval.csv,③孤立森林：f1（基线场景）
+sybil_isolation_forest_hard_negative_fpr,0.0225,比例,outputs/tables/sybil_eval.csv,③孤立森林：困难样本（共用 Wi-Fi 的真实用户）被误杀的比例
+sybil_isolation_forest_budget_saved_usd,1435.5,USD,outputs/tables/sybil_eval.csv,③孤立森林：拦截后少发的羊毛党奖励（期望成本口径）
+sybil_combined_precision,0.96,比例,outputs/tables/sybil_eval.csv,组合方案：precision（基线场景）
+sybil_combined_recall,0.95,比例,outputs/tables/sybil_eval.csv,组合方案：recall（基线场景）
+sybil_combined_f1,0.954974,比例,outputs/tables/sybil_eval.csv,组合方案：f1（基线场景）
+sybil_combined_hard_negative_fpr,0.05,比例,outputs/tables/sybil_eval.csv,组合方案：困难样本（共用 Wi-Fi 的真实用户）被误杀的比例
+sybil_combined_budget_saved_usd,1698.75,USD,outputs/tables/sybil_eval.csv,组合方案：拦截后少发的羊毛党奖励（期望成本口径）
+sybil_red_team_rules_recall,0.814167,比例,outputs/tables/sybil_redteam.csv,红队：改掉免费行为：①规则打分的召回率
+sybil_red_team_graph_recall,0.850833,比例,outputs/tables/sybil_redteam.csv,红队：改掉免费行为：②关联图谱的召回率
+sybil_red_team_isolation_forest_recall,0.74875,比例,outputs/tables/sybil_redteam.csv,红队：改掉免费行为：③孤立森林的召回率
+sybil_red_team_delayed_cashout_rules_recall,0.245417,比例,outputs/tables/sybil_redteam.csv,红队 + 延迟提现：①规则打分的召回率
+sybil_red_team_delayed_cashout_graph_recall,0.850833,比例,outputs/tables/sybil_redteam.csv,红队 + 延迟提现：②关联图谱的召回率
+sybil_red_team_delayed_cashout_isolation_forest_recall,0.245,比例,outputs/tables/sybil_redteam.csv,红队 + 延迟提现：③孤立森林的召回率
+policy_baseline_block_plus_review_recall,1.0,比例,outputs/tables/sybil_policy_compare.csv,基线：推荐方案拦截 + 复核覆盖的羊毛号比例
+policy_baseline_n_review,1088,个,outputs/tables/sybil_policy_compare.csv,"基线：推荐方案的复核队列人数（人力上限 2,000）"
+policy_red_team_block_plus_review_recall,0.94,比例,outputs/tables/sybil_policy_compare.csv,红队：改掉免费行为：推荐方案拦截 + 复核覆盖的羊毛号比例
+policy_red_team_n_review,1299,个,outputs/tables/sybil_policy_compare.csv,"红队：改掉免费行为：推荐方案的复核队列人数（人力上限 2,000）"
+policy_red_team_delayed_cashout_block_plus_review_recall,0.8525,比例,outputs/tables/sybil_policy_compare.csv,红队 + 延迟提现：推荐方案拦截 + 复核覆盖的羊毛号比例
+policy_red_team_delayed_cashout_n_review,3387,个,outputs/tables/sybil_policy_compare.csv,"红队 + 延迟提现：推荐方案的复核队列人数（人力上限 2,000）"
+policy_baseline_blocked_legit,14,个,outputs/tables/sybil_policy_compare.csv,基线：推荐方案自动拦截误杀的真实用户
+policy_red_team_combined_blocked_legit,109,个,outputs/tables/sybil_policy_compare.csv,红队：对照方案（组合方案拦截）误杀的真实用户
+stealth_baseline_reviewed,0.958333,比例,outputs/tables/sybil_channel_recall.csv,基线：全面伪装团伙进入复核队列的比例
+stealth_baseline_blocked,0.041667,比例,outputs/tables/sybil_channel_recall.csv,基线：全面伪装（交易所出入金 + 拟人节奏）被自动拦截的比例（推荐方案）
+stealth_baseline_missed,0.0,比例,outputs/tables/sybil_channel_recall.csv,基线：全面伪装（交易所出入金 + 拟人节奏）被漏掉的比例（推荐方案）
+human_farm_baseline_blocked,0.966216,比例,outputs/tables/sybil_channel_recall.csv,基线：真人众包（兼职刷单）被自动拦截的比例（推荐方案）
+human_farm_baseline_missed,0.0,比例,outputs/tables/sybil_channel_recall.csv,基线：真人众包（兼职刷单）被漏掉的比例（推荐方案）
+human_farm_baseline_reviewed,0.033784,比例,outputs/tables/sybil_channel_recall.csv,基线：真人众包（兼职刷单）被送复核的比例（推荐方案）
+stealth_red_team_reviewed,1.0,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：全面伪装团伙进入复核队列的比例
+stealth_red_team_blocked,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：全面伪装（交易所出入金 + 拟人节奏）被自动拦截的比例（推荐方案）
+stealth_red_team_missed,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：全面伪装（交易所出入金 + 拟人节奏）被漏掉的比例（推荐方案）
+human_farm_red_team_blocked,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：真人众包（兼职刷单）被自动拦截的比例（推荐方案）
+human_farm_red_team_missed,0.972973,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：真人众包（兼职刷单）被漏掉的比例（推荐方案）
+human_farm_red_team_reviewed,0.027027,比例,outputs/tables/sybil_channel_recall.csv,红队：改掉免费行为：真人众包（兼职刷单）被送复核的比例（推荐方案）
+policy_red_team_blocked_legit,14,个,outputs/tables/sybil_policy_compare.csv,红队：改掉免费行为：推荐方案自动拦截误杀的真实用户
+stealth_red_team_delayed_cashout_reviewed,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：全面伪装团伙进入复核队列的比例
+stealth_red_team_delayed_cashout_blocked,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：全面伪装（交易所出入金 + 拟人节奏）被自动拦截的比例（推荐方案）
+stealth_red_team_delayed_cashout_missed,1.0,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：全面伪装（交易所出入金 + 拟人节奏）被漏掉的比例（推荐方案）
+human_farm_red_team_delayed_cashout_blocked,0.0,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：真人众包（兼职刷单）被自动拦截的比例（推荐方案）
+human_farm_red_team_delayed_cashout_missed,0.972973,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：真人众包（兼职刷单）被漏掉的比例（推荐方案）
+human_farm_red_team_delayed_cashout_reviewed,0.027027,比例,outputs/tables/sybil_channel_recall.csv,红队 + 延迟提现：真人众包（兼职刷单）被送复核的比例（推荐方案）
+policy_red_team_delayed_cashout_blocked_legit,14,个,outputs/tables/sybil_policy_compare.csv,红队 + 延迟提现：推荐方案自动拦截误杀的真实用户
+invite_cap,10,次/人,outputs/tables/sybil_budget.csv,假设：每人邀请奖励上限
+policy_review_capacity,2000,个,outputs/tables/sybil_policy_compare.csv,复核人力上限（假设：账号数的 5%）
+redteam_combined_extra_legit_blocked,95,个,outputs/tables/sybil_policy_tradeoff.csv,红队：组合方案自动拦截比推荐方案多误杀的真实用户
+delay_cashout_mean_days_to_cashout,3.525898,天,outputs/tables/sybil_delay_cost.csv,照常提现：首充到第一次提现的平均天数（红队里会提现的羊毛号）
+delay_cashout_mean_days_locked,22.698594,天,outputs/tables/sybil_delay_cost.csv,延迟提现：本金锁定到审核结束的平均天数（下限）
+rule_deposit_and_run_legit_hit_rate,0.007952,比例,outputs/tables/sybil_rules.csv,"""提现跑路""规则在真实用户里的命中率"
+rule_deposit_and_run_sybil_hit_rate,0.938333,比例,outputs/tables/sybil_rules.csv,"""提现跑路""规则在羊毛党里的命中率"
+sybil_red_team_delayed_cashout_isolation_forest_precision,0.294,比例,outputs/tables/sybil_redteam.csv,红队 + 延迟提现：孤立森林的精确率
+sim_n_accounts,40000,个,outputs/tables/campaign_summary.csv,模拟活动的参与账号数
+sim_n_sybil,2400,个,outputs/tables/campaign_summary.csv,羊毛账号数（标准答案）
+sim_sybil_share,0.06,比例,outputs/tables/campaign_summary.csv,羊毛账号占比
+sim_n_rings,20,个,outputs/tables/campaign_summary.csv,羊毛团伙数
+sim_n_hard_negative,400,个,outputs/tables/campaign_summary.csv,困难样本数：共用 Wi-Fi 的真实家庭/宿舍用户
+excel_crosscheck_n_checks,42,项,outputs/tables/excel_crosscheck_summary.csv,交叉校验页的检查项数
+excel_crosscheck_n_consistent,42,项,outputs/tables/excel_crosscheck_summary.csv,Excel 公式结果 = Python 结果的项数
+excel_crosscheck_n_linked,30,项,outputs/tables/excel_crosscheck_summary.csv,其中能对上 key_numbers 指标的项数
+excel_crosscheck_tolerance,1e-09,比例,outputs/tables/excel_crosscheck_summary.csv,允许的相对误差

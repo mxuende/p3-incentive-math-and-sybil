@@ -1,0 +1,12 @@
+metric,value,unit,note
+expected_invites_per_seed,0.544,人,前 3 层合计（精确解）
+mc_invites_per_seed,0.539195,人,蒙特卡洛 20 万棵树，z = -2.23
+reward_cost_per_seed,0.24480000000000002,USD,邀请奖励成本（每次奖励 1 抽 = 0.45 USD）
+infinite_levels_invites,0.55,人,不限层数时（第 3 层之后沿用 K=0.2）
+draws_per_seed,2.088,抽,自己 1 抽 + 邀请奖励 + 被邀请人自己的首充抽奖
+total_cost_per_seed,0.9396000000000001,USD,每个渠道种子用户带来的全部抽奖成本
+total_cost_per_new_user,0.6085492227979276,USD/人,摊到每个新用户（含被邀请人）
+attack_k1.5_invites_per_seed,7.125,人,若羊毛党把 K 刷到 1.5（3 层内）
+level4_plus_population_share,0.0038709677419354873,比例,模型没算的第 4 层及以后被邀请人占全部参与者的比例（K 沿用 0.2）
+mean_draws_per_user_incl_level4_plus,1.350967741935484,抽/人,把他们（每人只有首充 1 抽）算进去后的每人平均抽数
+level4_plus_mean_draws_rel_change,-0.0010085279940673653,比例,每人平均抽数的相对变化（负数 = 模型略高估每人成本）

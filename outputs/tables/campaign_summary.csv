@@ -1,0 +1,10 @@
+metric,value,note
+n_accounts,40000,参与账号数
+n_sybil,2400,羊毛账号数（标准答案）
+sybil_share,0.06,羊毛账号占比
+n_rings,20,羊毛团伙数
+n_hard_negative,400,困难样本：共用 Wi-Fi 的真实家庭/宿舍用户
+hard_negative_share,0.01,困难样本占比
+n_activity_rows,311826,行为事件条数
+n_funding_rows,37737,链上转入条数
+n_withdrawal_rows,8355,提现条数
